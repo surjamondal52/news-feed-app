@@ -116,13 +116,5 @@ Access it in your code as:
 
 const apiKey = import.meta.env.VITE_NEWS_API_KEY;
 
-🌐 Deployment
-
-The app is deployed on Netlify (or Vercel).
-You can view the live version here:
-👉 Live Demo
-
 🧑‍💻 Developer
-
 Name: Surja Mondal
-Role: Frontend Developer | React Enthusiast
