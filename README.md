@@ -1,70 +1,128 @@
-# Getting Started with Create React App
+📰 News Feed App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and stylish React-based News Feed App that fetches live news articles using a free public News API.
+The app includes search functionality, category filters, loading and error states, and clean UI styling powered by Tailwind CSS.
 
-## Available Scripts
+🎯 Objective
 
-In the project directory, you can run:
+To build an interactive, responsive news application that dynamically displays real-time news content fetched from an API, demonstrating skills in:
 
-### `npm start`
+React Functional Components
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Hooks (useState, useEffect)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Tailwind CSS
 
-### `npm test`
+API Integration and Async Fetching
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+⚙️ Tech Stack
+Component	Technology
+Frontend	React.js (Functional Components + Hooks)
+Styling	Tailwind CSS
+API	NewsAPI.org
+ or GNews.io
 
-### `npm run build`
+Deployment	Netlify / Vercel
+Version Control	Git + GitHub
+✨ Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+✅ Fetches and displays latest news articles with:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Title
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Image
 
-### `npm run eject`
+Description or short content
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+✅ Search bar to filter articles by keyword
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+✅ Loading and error handling states
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+✅ Responsive design using Tailwind
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+✅ (Optional Bonus Features)
 
-## Learn More
+Category filters (Technology, Sports, Business, etc.)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Dark/Light theme toggle
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Pagination or infinite scroll
 
-### Code Splitting
+🧩 Project Structure
+news-feed-app/
+├── src/
+│   ├── components/
+│   │   ├── NewsList.jsx
+│   │   ├── NewsItem.jsx
+│   │   └── SearchBar.jsx
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── public/
+├── package.json
+├── tailwind.config.js
+├── postcss.config.js
+└── README.md
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+🧠 How to Run Locally
 
-### Analyzing the Bundle Size
+1️⃣ Clone this repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+git clone https://github.com/<your-username>/news-feed-app.git
+cd news-feed-app
 
-### Making a Progressive Web App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+2️⃣ Install dependencies
 
-### Advanced Configuration
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
+3️⃣ Run the app
+If using Vite:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+npm run dev
 
-### `npm run build` fails to minify
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+If using Create React App:
+
+npm start
+
+
+4️⃣ Open in browser
+
+http://localhost:5173
+
+
+or
+
+http://localhost:3000
+
+🔑 API Configuration
+
+Get a free API key from:
+
+https://newsapi.org/
+
+or
+
+https://gnews.io/
+
+Create a .env file in your project root:
+
+VITE_NEWS_API_KEY=your_api_key_here
+
+
+Access it in your code as:
+
+const apiKey = import.meta.env.VITE_NEWS_API_KEY;
+
+🌐 Deployment
+
+The app is deployed on Netlify (or Vercel).
+You can view the live version here:
+👉 Live Demo
+
+🧑‍💻 Developer
+
+Name: Surja Mondal
+Role: Frontend Developer | React Enthusiast
