@@ -18,7 +18,12 @@ const fetchNews = async (append = false) => {
   setError(false);
   try {
     const proxy = "https://api.allorigins.win/raw?url=";
-    const url = `https://gnews.io/api/v4/search?q=${search}&page=${page}&max=10&lang=en&token=38713223a859160cb6972dbbc6ab863b`;
+    const apiKey = process.env.REACT_APP_GNEWS_API_KEY;
+    const url = `https://gnews.io/api/v4/search?q=${search}&page=${page}&max=10&lang=en&token=${apiKey}`;
+
+    // const apiKey = import.meta.env.VITE_GNEWS_API_KEY;
+    // console.log("API KEY:", apiKey); // temporary check
+
 
     const res = await fetch(proxy + encodeURIComponent(url));
     const data = await res.json();

@@ -19,10 +19,9 @@ API Integration and Async Fetching
 Component	Technology
 Frontend	React.js (Functional Components + Hooks)
 Styling	Tailwind CSS
-API	NewsAPI.org
- or GNews.io
+API GNews.io
 
-Deployment	Netlify / Vercel
+Deployment	Netlify
 Version Control	Git + GitHub
 ✨ Features
 
@@ -48,27 +47,11 @@ Dark/Light theme toggle
 
 Pagination or infinite scroll
 
-🧩 Project Structure
-news-feed-app/
-├── src/
-│   ├── components/
-│   │   ├── NewsList.jsx
-│   │   ├── NewsItem.jsx
-│   │   └── SearchBar.jsx
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── public/
-├── package.json
-├── tailwind.config.js
-├── postcss.config.js
-└── README.md
-
 🧠 How to Run Locally
 
 1️⃣ Clone this repository
 
-git clone https://github.com/<your-username>/news-feed-app.git
+git clone https://github.com/<surjamondal52>/news-feed-app.git
 cd news-feed-app
 
 
@@ -101,10 +84,6 @@ http://localhost:3000
 
 Get a free API key from:
 
-https://newsapi.org/
-
-or
-
 https://gnews.io/
 
 Create a .env file in your project root:
@@ -115,6 +94,12 @@ VITE_NEWS_API_KEY=your_api_key_here
 Access it in your code as:
 
 const apiKey = import.meta.env.VITE_NEWS_API_KEY;
+
+🌐 Deployment
+
+The app is deployed on Netlify (or Vercel).
+You can view the live version here:
+👉 Live Demo: https://news-feed-app-with-react.netlify.app/
 
 🧑‍💻 Developer
 Name: Surja Mondal
