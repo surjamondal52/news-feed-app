@@ -13,25 +13,29 @@ function App() {
 
   const categories = ["Technology", "Sports", "Business", "Health", "Science"];
 
-  const fetchNews = async (append = false) => {
-    setLoading(true);
-    setError(false);
-    try {
-      const res = await fetch(
-        `https://gnews.io/api/v4/search?q=${search}&page=${page}&max=10&lang=en&token=38713223a859160cb6972dbbc6ab863b`
-      );
-      const data = await res.json();
-      if (data.articles) {
-        setArticles(append ? [...articles, ...data.articles] : data.articles);
-      } else {
-        setArticles([]);
-      }
-    } catch (err) {
-      setError(true);
-    } finally {
-      setLoading(false);
+const fetchNews = async (append = false) => {
+  setLoading(true);
+  setError(false);
+  try {
+    const proxy = "https://api.allorigins.win/raw?url=";
+    const url = `https://gnews.io/api/v4/search?q=${search}&page=${page}&max=10&lang=en&token=38713223a859160cb6972dbbc6ab863b`;
+
+    const res = await fetch(proxy + encodeURIComponent(url));
+    const data = await res.json();
+
+    if (data.articles) {
+      setArticles(append ? [...articles, ...data.articles] : data.articles);
+    } else {
+      setArticles([]);
     }
-  };
+  } catch (err) {
+    console.error("Error fetching news:", err);
+    setError(true);
+  } finally {
+    setLoading(false);
+  }
+};
+
 
   useEffect(() => {
     fetchNews();
